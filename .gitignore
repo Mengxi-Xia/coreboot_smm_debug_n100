@@ -1,0 +1,58 @@
+extended-junit.xml
+junit.xml
+abuild*.xml
+.config
+.config.old
+defconfig
+.coreboot-version
+.xcompile
+.ccwrap
+build/
+coreboot-builds/
+coreboot-builds*/
+generated/
+
+site-local
+
+*.\#
+*.a
+*.bin
+*.debug
+!Kconfig.debug
+*.elf
+*.fd
+*.o
+*.o.d
+*.out
+*.pyc
+*.sw[po]
+/*.rom
+.test
+.dependencies
+
+# Development friendly files
+tags
+.clang_complete
+.cache
+compile_commands.json
+.vscode/
+.clangd
+
+# Generated dependencies for this source-only research submission.
+# Fixed revisions are fetched by build-smm.sh, not copied from lab caches.
+/3rdparty/fsp/
+/3rdparty/blobs/
+/3rdparty/intel-microcode/
+/3rdparty/vboot/
+/3rdparty/libgfxinit/
+/3rdparty/libhwbase/
+/payloads/external/edk2/workspace/
+
+# Cross-compile toolkits
+xgcc/
+tarballs/
+
+# editor backup files, temporary files, IDE project files
+*~
+*.kate-swp
+*.kdev4

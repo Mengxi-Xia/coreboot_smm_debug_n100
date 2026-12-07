@@ -1,0 +1,80 @@
+{
+  "scope": "Coreboot firmware only; no OS, host debugger, deployment scripts, private keys or flash backups.",
+  "upstream_repository": "https://review.coreboot.org/coreboot.git",
+  "upstream_commit": "18352c02e519fe6e59cdca50f81c0db3f527f2b7",
+  "dependencies": [
+    {
+      "path": "3rdparty/blobs",
+      "commit": "6f42f0f39b9ec4499c7e41a6d086f7b455823aa6"
+    },
+    {
+      "path": "3rdparty/fsp",
+      "commit": "7cb9638a8d2233017fcc37e446bc8656bb27e92e"
+    },
+    {
+      "path": "3rdparty/intel-microcode",
+      "commit": "98f8d817ca3d560c48ae988bd805d1b53b48a631"
+    },
+    {
+      "path": "3rdparty/libgfxinit",
+      "commit": "6d971afd9b82fa79698f11f1f664db7347928d24"
+    },
+    {
+      "path": "3rdparty/libhwbase",
+      "commit": "5bd7c1101c0b8610949e0172b0e1a0072fd03638"
+    },
+    {
+      "path": "3rdparty/vboot",
+      "commit": "5c360ef458b0a013d8a6d47724bb0fffb5accbcf"
+    },
+    {
+      "path": "payloads/external/edk2/workspace/mrchromebox",
+      "repository": "https://github.com/mrchromebox/edk2.git",
+      "commit": "ac7f573852a6e17de85c76070ded2ddd6705291d"
+    }
+  ],
+  "research_source_sha256": {
+    "src/mainboard/cwwk/adl/Kconfig": "ab2613a65224ccb66e2dea03b84d75b893254e462f68d470f4fcbe1017ef7b0b",
+    "src/mainboard/cwwk/adl/Makefile.mk": "fbab1bcca860c15b2e7c43dda04720b618a426a59ef6b2467903ad7d83351979",
+    "src/mainboard/cwwk/adl/variants/cw-adlntb-1c2l-v3.0/gpio.c": "2cd6d3642fcfd80b663ab75d798b1501424db3bb466b7b45a9267c4d8c0efc79",
+    "src/mainboard/cwwk/adl/variants/cw-adlntb-1c2l-v3.0/romstage.c": "c517f7cfbaa37b02fd0c68eaf149433e14c766f5f82aa0ebd04fb034b8f198c8",
+    "src/soc/intel/common/block/include/intelblocks/smihandler.h": "3de67c09bebe9e9cc2304bc3350341b088b1cb0e3fa0ef3a29612657171023ca",
+    "src/soc/intel/common/block/smm/smihandler.c": "efb6201e11aaa820dc295ac865d0f5df92f055f51e2802c7842b99ce9c8fcf73",
+    "src/mainboard/cwwk/adl/variants/cw-adlntb-1c2l-v3.0/data.vbt": "90a918e22c43d38f09dfdcc3f8fb05f315080b8df57e4fe9b771d7cca2200207",
+    "src/mainboard/cwwk/adl/variants/cw-adlntb-1c2l-v3.0/gpio_e14_probe.inc": "e59453ec6061548b3ea7086744a5136d5a9633895c8ad3dfeb0c8b3d0b7717cf",
+    "src/mainboard/cwwk/adl/variants/cw-adlntb-1c2l-v3.0/gpio_e7_probe.inc": "ca4c5e7a3a94bed4ff40cb55bf8814d194452f05f1385725aa905c04251e60ca",
+    "src/mainboard/cwwk/adl/variants/cw-adlntb-1c2l-v3.0/gpio_e7_probe_logic.h": "7278dde7d92d98284c5fbfa0b10801e2b07bedaf586915d3b6f12ae24bea49df",
+    "src/mainboard/cwwk/adl/variants/cw-adlntb-1c2l-v3.0/hdmi_debug_gate.h": "2e81d847461a93164d81b07440629827c1c21c42dbe9537c42540eac26416b1c",
+    "src/mainboard/cwwk/adl/variants/cw-adlntb-1c2l-v3.0/inline_smi_patch.h": "7fdc18622157dfc7f7c94376289a554b01849a0847aa8f1c6902bd8565acfa1f",
+    "src/mainboard/cwwk/adl/variants/cw-adlntb-1c2l-v3.0/smihandler.c": "047b6a7231d8da7d6cd564e9d7f61be930e076e045612f4f0cdc896cfc6ea521",
+    "src/mainboard/cwwk/adl/variants/cw-adlntb-1c2l-v3.0/smm_gdb.c": "b412e6af9bc28fb0b983563c7057b778ca0fb44660eb40380d37510350cfd5a5",
+    "src/mainboard/cwwk/adl/variants/cw-adlntb-1c2l-v3.0/smm_gdb.h": "3cbb801466e0baacd7caf97f9206913da184e38b3fda80861db1888010cff098",
+    "src/mainboard/cwwk/adl/variants/cw-adlntb-1c2l-v3.0/smm_step.inc": "3f38fe7664d7aba053b93013609b8e68e6d962853107b280c83119316d0bc80d"
+  },
+  "recorded_config_sha256": "456826ce96684af1cd2f14a9df550ffaa0b08e8c5d2ef7ae1f9e6aa4cc61e755",
+  "published_config_sha256": "b4d9452927ada2206f00cc0fab155729c734d4c8d9ac777c472070dfb2cdf59a",
+  "config_change": "EDK2_TAG_OR_REV pinned from a moving branch to the recorded source commit.",
+  "fresh_rom_build_performed": true,
+  "snapshot_date": "2026-12-06",
+  "updated_research_files": ["smm_gdb.c", "smm_step.inc"],
+  "incremental_lab_build_performed": true,
+  "lab_rom_sha256": "4e7b060e80d99a8acff6972c025b892ada79e3483bc4824966b257e021dd1bc9",
+  "lab_coreboot_region_flash_and_readback_verified": true,
+  "lab_reboot_ssh_recovered": true,
+  "physical_long_idle_gdb_test_performed": false,
+  "export_validation": {
+    "date": "2026-12-06",
+    "clean_coreboot_and_edk2_outputs_built": true,
+    "existing_cross_compiler_used": "i386-elf-gcc 15.2.0, coreboot toolchain v2026-07-16_7549c0f6f8",
+    "cross_compiler_bootstrap_completed": false,
+    "new_rom_sha256": "1f474fb6e08495c5df89b547047c496196fd30614e85fc2e0bf6411d5226cc97",
+    "byte_identical_to_deployed_rom": false,
+    "fmap_and_non_coreboot_bytes_identical": true,
+    "research_source_files_identical": 16,
+    "research_objects_identical_after_stripping_debug": 5,
+    "new_rom_flashed_or_boot_tested": false,
+    "packaging_fixes": ["Document/check ImageMagick prerequisite", "Bound Git discovery to exclude unrelated parent repositories"],
+    "known_unfixed_decoder_issue": "Some 0x66 operand-size overrides have incorrect immediate-length decoding."
+  },
+  "verification": "The exported coreboot and EDK2 built in a separate directory using freshly fetched dependencies and the deployed cross compiler; no old ROM or payload output was copied. All 16 research sources and 5 stripped research objects match. FMAP and non-COREBOOT bytes match; the full ROM and rebuilt payload differ. This is not binary identity or new-ROM hardware validation. Cross-compiler bootstrap was not completed."
+}
